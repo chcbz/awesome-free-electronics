@@ -331,3 +331,7 @@ https://antennaknobs.dev/,AntennaKNoBs,rf;antenna;simulator;open-source;added 20
 https://hongselectronics.github.io/OpenELINT/,OpenELINT Lab,rf;dsp;simulator;open-source;added 2026-11-28,"30 interactive browser modules on radar, electronic warfare and ELINT equations."
 https://quicksmith.online/,QuickSmith,rf;calculator;simulator;open-source;added 2026-11-28,Free open-source browser rebuild of a 1993 Smith chart and matching-network design tool.
 https://ngspice-circuit.vercel.app,NGSpice Circuit Simulator Studio,analog;simulator;ai-built-tool;open-source;added 2026-11-28,"Vercel-hosted ngspice schematic simulator with 555, op-amp, filter and logic examples."
+https://khan.usc.edu/introduction-to-electrical-engineering/,Intro to Electrical Engineering: Building Intelligent Hardware (USC),basics;course;book;open-source;added 2026-11-29,"Free USC textbook with slides, ten labs, lab software and an open-source demo board."
+https://spiyk.github.io/,Spiyk,digital;course;tool;open-source;added 2026-11-29,"Free open-source lessons and browser playgrounds for learning neuromorphic computing."
+https://www.zerotoasiccourse.com/post/ai_codesigned_radio/,Zero to ASIC: AI-codesigned analog radio,analog;blog;ai-built-tool;added 2026-11-29,"Interactive explainer of a radio chip designed with AI, with 3D layouts of each block."
+https://dev.to/open-madscience/spicey-electrons-57gg,Spicey Electrons,analog;simulator;tool;ai-built-tool;added 2026-11-29,"Beginner-friendly browser circuit simulator with a real SPICE engine and scope probes."

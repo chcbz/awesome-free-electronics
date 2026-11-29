@@ -1,6 +1,6 @@
 # Awesome Free Electronics ⚡
 
-![Resources](https://img.shields.io/badge/resources-1030-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
+![Resources](https://img.shields.io/badge/resources-1034-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
 
 A curated list of **free and open-source** electronics tools, simulators, calculators, blogs, YouTube channels, courses, free assets and project-based-learning (PBL) projects, from basic electronics to analog, digital, PCB design, embedded systems, IoT, VLSI, FPGA, robotics, PLC, RF, power electronics and more.
 
@@ -19,7 +19,7 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 - [🧾 Calculators & Reference Tools](#calculators--reference-tools) (48)
 - [🗂️ PCB Community Projects & Free Assets](#pcb-community-projects--free-assets) (60)
 - [📺 YouTube, Blogs, Courses, Communities & AI-Built Tools](#youtube-blogs-courses-communities--ai-built-tools) (63)
-- [🆕 Latest Additions](#latest-additions) (330)
+- [🆕 Latest Additions](#latest-additions) (334)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -1135,6 +1135,10 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 | [OpenELINT Lab](https://hongselectronics.github.io/OpenELINT/) | 30 interactive browser modules on radar, electronic warfare and ELINT equations. | `rf` `dsp` `simulator` `open-source` `added 2026-11-28` |
 | [QuickSmith](https://quicksmith.online/) | Free open-source browser rebuild of a 1993 Smith chart and matching-network design tool. | `rf` `calculator` `simulator` `open-source` `added 2026-11-28` |
 | [NGSpice Circuit Simulator Studio](https://ngspice-circuit.vercel.app) | Vercel-hosted ngspice schematic simulator with 555, op-amp, filter and logic examples. | `analog` `simulator` `ai-built-tool` `open-source` `added 2026-11-28` |
+| [Intro to Electrical Engineering: Building Intelligent Hardware (USC)](https://khan.usc.edu/introduction-to-electrical-engineering/) | Free USC textbook with slides, ten labs, lab software and an open-source demo board. | `basics` `course` `book` `open-source` `added 2026-11-29` |
+| [Spiyk](https://spiyk.github.io/) | Free open-source lessons and browser playgrounds for learning neuromorphic computing. | `digital` `course` `tool` `open-source` `added 2026-11-29` |
+| [Zero to ASIC: AI-codesigned analog radio](https://www.zerotoasiccourse.com/post/ai_codesigned_radio/) | Interactive explainer of a radio chip designed with AI, with 3D layouts of each block. | `analog` `blog` `ai-built-tool` `added 2026-11-29` |
+| [Spicey Electrons](https://dev.to/open-madscience/spicey-electrons-57gg) | Beginner-friendly browser circuit simulator with a real SPICE engine and scope probes. | `analog` `simulator` `tool` `ai-built-tool` `added 2026-11-29` |
 
 <sub>[⬆ back to top](#contents)</sub>
 
@@ -1149,4 +1153,4 @@ Found a great free or open-source electronics resource? See [CONTRIBUTING.md](CO
 This list is released under CC0 1.0. Each linked resource keeps its own licence.
 
 
-<sub>Last generated 2026-11-28.</sub>
+<sub>Last generated 2026-11-29.</sub>
