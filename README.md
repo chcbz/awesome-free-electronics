@@ -1,6 +1,6 @@
 # Awesome Free Electronics ⚡
 
-![Resources](https://img.shields.io/badge/resources-1034-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
+![Resources](https://img.shields.io/badge/resources-1045-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
 
 A curated list of **free and open-source** electronics tools, simulators, calculators, blogs, YouTube channels, courses, free assets and project-based-learning (PBL) projects, from basic electronics to analog, digital, PCB design, embedded systems, IoT, VLSI, FPGA, robotics, PLC, RF, power electronics and more.
 
@@ -19,7 +19,7 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 - [🧾 Calculators & Reference Tools](#calculators--reference-tools) (48)
 - [🗂️ PCB Community Projects & Free Assets](#pcb-community-projects--free-assets) (60)
 - [📺 YouTube, Blogs, Courses, Communities & AI-Built Tools](#youtube-blogs-courses-communities--ai-built-tools) (63)
-- [🆕 Latest Additions](#latest-additions) (334)
+- [🆕 Latest Additions](#latest-additions) (345)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -1139,6 +1139,17 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 | [Spiyk](https://spiyk.github.io/) | Free open-source lessons and browser playgrounds for learning neuromorphic computing. | `digital` `course` `tool` `open-source` `added 2026-11-29` |
 | [Zero to ASIC: AI-codesigned analog radio](https://www.zerotoasiccourse.com/post/ai_codesigned_radio/) | Interactive explainer of a radio chip designed with AI, with 3D layouts of each block. | `analog` `blog` `ai-built-tool` `added 2026-11-29` |
 | [Spicey Electrons](https://dev.to/open-madscience/spicey-electrons-57gg) | Beginner-friendly browser circuit simulator with a real SPICE engine and scope probes. | `analog` `simulator` `tool` `ai-built-tool` `added 2026-11-29` |
+| [Electronics 101 (3D interactive lessons)](https://electronics-101-six.vercel.app/) | Free no-signup WebGL course with 48 hands-on 3D lessons from open circuits and Ohm's law to capacitors, transistors and sensors. | `basics` `course` `ai-built-tool` `free (proprietary)` `added 2026-11-30` |
+| [REED's Engineering Labs](https://reedos.github.io/ee-labs) | MIT-licensed interactive circuits, signals and control labs (89 circuit experiments, filters, Bode plots, root locus) where one circuit carries across all four labs. | `basics` `analog` `simulator` `course` `open-source` `added 2026-11-30` |
+| [ohmlet (3D breadboard simulator)](https://github.com/JENW1N/ohmlet) | MIT-licensed browser 3D breadboard simulator with hybrid analog+digital solving, oscilloscope and instruments. | `basics` `analog` `simulator` `ai-built-tool` `open-source` `added 2026-11-30` |
+| [NodeSim (browser SPICE simulator)](https://github.com/SiD4422/multisimLive) | MIT-licensed ngspice-in-WebAssembly schematic simulator with transient, AC Bode, noise and sweep analyses, 250+ models and KiCad netlist export. | `analog` `simulator` `tool` `open-source` `added 2026-11-30` |
+| [The Analog Thing Simulator](https://pavel-krivanek.github.io/The-Analog-Thing-Simulator/public/) | Dependency-free browser simulator of The Analog Thing analog computer with an editable patch panel and oscilloscope. | `analog` `simulator` `tool` `free (proprietary)` `added 2026-11-30` |
+| [Tube Amp CAD](https://aerocat.tech/posts/tube-amp-cad/) | MIT-licensed browser schematic editor and simulator for tube and op-amp audio circuits with curve tracer and bench-checked models. | `analog` `simulator` `tool` `open-source` `added 2026-11-30` |
+| [The Art of Analog IC Design](https://www.skillsurf.org/art_of_aicd/) | Free CC BY open course that takes you from the MOSFET and gm/ID method to a laid-out analog chip using Xschem, ngspice, KLayout and open PDKs. | `analog` `course` `book` `open-source` `added 2026-11-30` |
+| [Educational-Animation.org](https://www.educational-animation.org/en/) | Free ad-free interactive electronics animations (voltage divider, RLC, transistor curves) under MIT and CC BY, with worksheets and offline HTML export. | `basics` `analog` `tool` `simulator` `open-source` `added 2026-11-30` |
+| [Chip Field Guide](https://www.chipfieldguide.com/) | Free interactive guides with simulations and quizzes that run from how transistors work through the RTL-to-GDS flow to CPUs, GPUs and FPGAs. | `digital` `vlsi` `course` `free (proprietary)` `added 2026-11-30` |
+| [RAW Electronics: Operational Amplifiers](https://raw.org/book/electronics/operational-amplifiers) | Free worked tutorial on five essential op-amp circuits with derivations, diagrams and datasheet-limit checks. | `analog` `blog` `free (proprietary)` `added 2026-11-30` |
+| [EKV MOSFET Model Notebooks](https://ekvmodel.com/notebooks/notebooks.html) | Free CC BY-NC-SA Quarto notebooks accompanying the EKV book on low-power analog CMOS design, including SC filters simulated with ngspice. | `analog` `course` `book` `open-source` `added 2026-11-30` |
 
 <sub>[⬆ back to top](#contents)</sub>
 
@@ -1153,4 +1164,4 @@ Found a great free or open-source electronics resource? See [CONTRIBUTING.md](CO
 This list is released under CC0 1.0. Each linked resource keeps its own licence.
 
 
-<sub>Last generated 2026-11-29.</sub>
+<sub>Last generated 2026-11-30.</sub>
