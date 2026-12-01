@@ -1,6 +1,6 @@
 # Awesome Free Electronics ⚡
 
-![Resources](https://img.shields.io/badge/resources-1045-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
+![Resources](https://img.shields.io/badge/resources-1059-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
 
 A curated list of **free and open-source** electronics tools, simulators, calculators, blogs, YouTube channels, courses, free assets and project-based-learning (PBL) projects, from basic electronics to analog, digital, PCB design, embedded systems, IoT, VLSI, FPGA, robotics, PLC, RF, power electronics and more.
 
@@ -19,7 +19,7 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 - [🧾 Calculators & Reference Tools](#calculators--reference-tools) (48)
 - [🗂️ PCB Community Projects & Free Assets](#pcb-community-projects--free-assets) (60)
 - [📺 YouTube, Blogs, Courses, Communities & AI-Built Tools](#youtube-blogs-courses-communities--ai-built-tools) (63)
-- [🆕 Latest Additions](#latest-additions) (345)
+- [🆕 Latest Additions](#latest-additions) (359)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -1150,6 +1150,20 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 | [Chip Field Guide](https://www.chipfieldguide.com/) | Free interactive guides with simulations and quizzes that run from how transistors work through the RTL-to-GDS flow to CPUs, GPUs and FPGAs. | `digital` `vlsi` `course` `free (proprietary)` `added 2026-11-30` |
 | [RAW Electronics: Operational Amplifiers](https://raw.org/book/electronics/operational-amplifiers) | Free worked tutorial on five essential op-amp circuits with derivations, diagrams and datasheet-limit checks. | `analog` `blog` `free (proprietary)` `added 2026-11-30` |
 | [EKV MOSFET Model Notebooks](https://ekvmodel.com/notebooks/notebooks.html) | Free CC BY-NC-SA Quarto notebooks accompanying the EKV book on low-power analog CMOS design, including SC filters simulated with ngspice. | `analog` `course` `book` `open-source` `added 2026-11-30` |
+| [JKU VLSI Design Course (RTL to GDSII)](https://iic-jku.github.io/vlsi-design/vlsi.html) | Open JKU course material teaching digital ASIC design with SystemVerilog, cocotb and the LibreLane flow on the IHP 130 nm open PDK through to a tapeout-ready RISC-V SoC. | `digital` `vlsi` `course` `book` `open-source` `added 2026-12-01` |
+| [Open-Source AMS Chip Design Tutorial (IHP SG13G2)](https://iic-jku.github.io/ihp-sg13g2-ams-chip-template/index.html) | Step-by-step walkthrough of an analog/mixed-signal chip flow on the IHP SG13G2 open PDK covering linting, synthesis, layout and verification. | `vlsi` `analog` `digital` `blog` `pbl-project` `open-source` `added 2026-12-01` |
+| [From Switch to CPU (MOSFET to RISC-V)](https://github.com/OrelMag/MOSFETtoRISCV) | MIT-licensed interactive static website that builds from a single MOSFET up through gates, adders and a multi-core RISC-V CPU, with every layer simulated and inspectable. | `digital` `vlsi` `pbl-project` `simulator` `open-source` `added 2026-12-01` |
+| [DLD IDE](https://tangled.org/lukaswerner.com/dld-ide) | Browser-based SystemVerilog IDE for digital logic courses with schematic entry, Icarus Verilog in WebAssembly, Surfer waveforms and a virtual DE10-Lite board. | `digital` `fpga` `tool` `simulator` `free (proprietary)` `added 2026-12-01` |
+| [SymbiYosys Formal Verification Tutorial](https://formal.org/tutorials/symbiyosys) | Ten-chapter hands-on tutorial that installs SymbiYosys and proves a FIFO, an AXI-Lite slave and the NERV RISC-V core using only open-source tools. | `digital` `fpga` `vlsi` `blog` `course` `free (proprietary)` `added 2026-12-01` |
+| [Learn VHDL and FPGA Design (Basys 3 course)](https://github.com/willijar/LearnVHDL) | GPL-licensed free course with 25 lecture videos, exercises and testbenches taking you from an AND gate to a stopwatch on the Basys 3. | `digital` `fpga` `course` `youtube` `pbl-project` `open-source` `added 2026-12-01` |
+| [ghdl-wasm](https://github.com/UnsignedChad/ghdl-wasm) | Open-source WebAssembly port of the GHDL VHDL simulator that runs compile, simulation and waveforms entirely in the browser. | `digital` `fpga` `tool` `simulator` `open-source` `added 2026-12-01` |
+| [GHDL vs NVC VHDL Simulator Benchmark](https://www.hdlfactory.com/post/2026/11/26/ghdl-nvc-vhdl-benchmark/) | Reproducible benchmark of two open-source VHDL simulators running CoreMark on a RISC-V core, with NVC finishing about 4.5x faster. | `digital` `fpga` `blog` `open-source` `added 2026-12-01` |
+| [OpenHW Explorer](https://openhwexplorer.com/en) | Apache-licensed navigator of 40 OpenHW RISC-V cores, verification suites, SoCs and tools with plain-English guides and learning paths. | `digital` `vlsi` `community` `blog` `open-source` `added 2026-12-01` |
+| [CORE-V Wally (CVW)](https://github.com/openhwgroup/cvw) | Configurable five-stage SystemVerilog RISC-V CPU from RV32E to RV64GC that boots Linux on FPGA and accompanies the RISC-V System-on-Chip Design textbook. | `digital` `fpga` `vlsi` `open-source` `pbl-project` `added 2026-12-01` |
+| [BOOM (Berkeley Out-of-Order Machine)](https://github.com/riscv-boom/riscv-boom) | BSD-licensed superscalar out-of-order RV64GC core written in Chisel, useful for studying modern CPU microarchitecture. | `digital` `vlsi` `open-source` `added 2026-12-01` |
+| [ESP Open SoC Platform](https://www.esp.cs.columbia.edu/) | Open-source Columbia platform for designing heterogeneous SoCs with accelerator flows, a network on chip, Linux-booting RISC-V tiles and FPGA prototyping. | `digital` `fpga` `vlsi` `open-source` `tool` `added 2026-12-01` |
+| [Tiny Tapeout VGA Playground](https://tinytapeout.github.io/vga-playground/) | GPL browser playground where you write Verilog and see live VGA output, with presets that can go on to a Tiny Tapeout chip shuttle. | `digital` `fpga` `tool` `simulator` `open-source` `added 2026-12-01` |
+| [RISC-V Learn](https://github.com/riscv/learn) | CC0 curated index of RISC-V courses, books, training and open implementations maintained by RISC-V International. | `digital` `vlsi` `community` `course` `open-source` `added 2026-12-01` |
 
 <sub>[⬆ back to top](#contents)</sub>
 
@@ -1164,4 +1178,4 @@ Found a great free or open-source electronics resource? See [CONTRIBUTING.md](CO
 This list is released under CC0 1.0. Each linked resource keeps its own licence.
 
 
-<sub>Last generated 2026-11-30.</sub>
+<sub>Last generated 2026-12-01.</sub>
