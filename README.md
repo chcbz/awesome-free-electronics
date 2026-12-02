@@ -1,6 +1,6 @@
 # Awesome Free Electronics ⚡
 
-![Resources](https://img.shields.io/badge/resources-1059-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
+![Resources](https://img.shields.io/badge/resources-1063-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
 
 A curated list of **free and open-source** electronics tools, simulators, calculators, blogs, YouTube channels, courses, free assets and project-based-learning (PBL) projects, from basic electronics to analog, digital, PCB design, embedded systems, IoT, VLSI, FPGA, robotics, PLC, RF, power electronics and more.
 
@@ -19,7 +19,7 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 - [🧾 Calculators & Reference Tools](#calculators--reference-tools) (48)
 - [🗂️ PCB Community Projects & Free Assets](#pcb-community-projects--free-assets) (60)
 - [📺 YouTube, Blogs, Courses, Communities & AI-Built Tools](#youtube-blogs-courses-communities--ai-built-tools) (63)
-- [🆕 Latest Additions](#latest-additions) (359)
+- [🆕 Latest Additions](#latest-additions) (363)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -1164,6 +1164,10 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 | [ESP Open SoC Platform](https://www.esp.cs.columbia.edu/) | Open-source Columbia platform for designing heterogeneous SoCs with accelerator flows, a network on chip, Linux-booting RISC-V tiles and FPGA prototyping. | `digital` `fpga` `vlsi` `open-source` `tool` `added 2026-12-01` |
 | [Tiny Tapeout VGA Playground](https://tinytapeout.github.io/vga-playground/) | GPL browser playground where you write Verilog and see live VGA output, with presets that can go on to a Tiny Tapeout chip shuttle. | `digital` `fpga` `tool` `simulator` `open-source` `added 2026-12-01` |
 | [RISC-V Learn](https://github.com/riscv/learn) | CC0 curated index of RISC-V courses, books, training and open implementations maintained by RISC-V International. | `digital` `vlsi` `community` `course` `open-source` `added 2026-12-01` |
+| [FieldForge](https://github.com/0xSufi/fieldforge) | Open-source KiCad plugin that runs GPU electromagnetic simulation on a chosen net or differential pair straight from the board. | `pcb` `tool` `open-source` `simulator` `added 2026-12-02` |
+| [KiLeidoscope](https://github.com/nvrooijen/KiLeidoscope) | Open-source KiCad 10 plugin bridging to Blender for real-time 3D viewing and rendering of boards, including flex PCBs. | `pcb` `tool` `open-source` `3d-models` `added 2026-12-02` |
+| [Awesome KiCad Projects](https://github.com/way2pramil/awesome-kicad-projects) | Curated list of open-source hardware designs made in KiCad, useful as real-world layout and routing references. | `pcb` `open-hardware` `community` `pbl-project` `open-source` `added 2026-12-02` |
+| [kicad-tools (2AMLogic)](https://github.com/2AMLogic/kicad-tools) | Standalone Python library to parse, edit and DRC-check KiCad schematic and PCB files without installing KiCad. | `pcb` `tool` `open-source` `added 2026-12-02` |
 
 <sub>[⬆ back to top](#contents)</sub>
 
@@ -1178,4 +1182,4 @@ Found a great free or open-source electronics resource? See [CONTRIBUTING.md](CO
 This list is released under CC0 1.0. Each linked resource keeps its own licence.
 
 
-<sub>Last generated 2026-12-01.</sub>
+<sub>Last generated 2026-12-02.</sub>
