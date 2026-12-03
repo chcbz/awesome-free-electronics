@@ -1,6 +1,6 @@
 # Awesome Free Electronics ⚡
 
-![Resources](https://img.shields.io/badge/resources-1063-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
+![Resources](https://img.shields.io/badge/resources-1084-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
 
 A curated list of **free and open-source** electronics tools, simulators, calculators, blogs, YouTube channels, courses, free assets and project-based-learning (PBL) projects, from basic electronics to analog, digital, PCB design, embedded systems, IoT, VLSI, FPGA, robotics, PLC, RF, power electronics and more.
 
@@ -19,7 +19,7 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 - [🧾 Calculators & Reference Tools](#calculators--reference-tools) (48)
 - [🗂️ PCB Community Projects & Free Assets](#pcb-community-projects--free-assets) (60)
 - [📺 YouTube, Blogs, Courses, Communities & AI-Built Tools](#youtube-blogs-courses-communities--ai-built-tools) (63)
-- [🆕 Latest Additions](#latest-additions) (363)
+- [🆕 Latest Additions](#latest-additions) (384)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -1168,6 +1168,27 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 | [KiLeidoscope](https://github.com/nvrooijen/KiLeidoscope) | Open-source KiCad 10 plugin bridging to Blender for real-time 3D viewing and rendering of boards, including flex PCBs. | `pcb` `tool` `open-source` `3d-models` `added 2026-12-02` |
 | [Awesome KiCad Projects](https://github.com/way2pramil/awesome-kicad-projects) | Curated list of open-source hardware designs made in KiCad, useful as real-world layout and routing references. | `pcb` `open-hardware` `community` `pbl-project` `open-source` `added 2026-12-02` |
 | [kicad-tools (2AMLogic)](https://github.com/2AMLogic/kicad-tools) | Standalone Python library to parse, edit and DRC-check KiCad schematic and PCB files without installing KiCad. | `pcb` `tool` `open-source` `added 2026-12-02` |
+| [Boreas (Intercreate)](https://github.com/intercreate/boreas) | Apache-2.0 ESP-IDF components that bring Zephyr's kernel API and device model on top of FreeRTOS. | `embedded` `iot` `tool` `open-source` `added 2026-12-03` |
+| [Embedded Programming ESP32 (SiliconWit)](https://github.com/SiliconWit/embedded-programming-esp32) | Free ESP-IDF course covering Wi-Fi, HTTP, MQTT, BLE, OTA updates and power management, ending in a sensor-network project. | `embedded` `iot` `course` `open-source` `added 2026-12-03` |
+| [esp-labs](https://github.com/agharsallah/esp-labs) | MIT-licensed ESP32-S3 PlatformIO learning labs for display, Wi-Fi, RFID/NFC and BLE with host tests. | `embedded` `iot` `course` `pbl-project` `open-source` `added 2026-12-03` |
+| [Mi Casa su Botnet? Learning IoT with ESP32](https://iot.unphone.net/plain-index.html) | Free CC-licensed Sheffield University textbook teaching IoT with the ESP32 and unPhone. | `embedded` `iot` `book` `open-source` `added 2026-12-03` |
+| [Makeability Lab ESP32 Wireless](https://makeabilitylab.github.io/physcomp/esp32/wireless.html) | Interactive open lessons on ESP32 WiFi, Bluetooth Classic, BLE and Web Serial/Web Bluetooth with p5.js. | `embedded` `iot` `course` `open-source` `added 2026-12-03` |
+| [Awesome Embedded Learning Studio](https://awesome-embedded-learning-studio.github.io/Awesome-Embedded/en) | Open engineering notes on embedded systems and modern C++ built around real projects. | `embedded` `blog` `open-source` `pbl-project` `added 2026-12-03` |
+| [Zephyr Web Server over Thread (Derek Molloy)](https://derekmolloy.ie/a-zephyr-web-server-on-the-seeed-xiao-nrf52840-over-thread-c-c) | Deep 34-minute guide building a Zephyr web server on an nRF52840 reached over Thread mesh. | `embedded` `iot` `blog` `pbl-project` `added 2026-12-03` |
+| [ESP32-S3 Fundamentals Course](https://github.com/Bayt-al-Hikmah/Esp32S3) | Eight-lecture beginner course from electronics basics to multitasking, Wi-Fi and BLE with ESP-IDF. | `embedded` `iot` `course` `open-source` `added 2026-12-03` |
+| [Lumen ESP32 Lighting Controller](https://github.com/charithmadhuranga/Lumen) | Open-source self-hosted ESP32 smart lighting controller with a 36-minute teardown video of its firmware. | `embedded` `iot` `open-source` `pbl-project` `added 2026-12-03` |
+| [Embedded Toolchain Lesson (kindatechnical)](https://kindatechnical.com/embedded-systems/lesson-12-programming-microcontrollers.html) | Free lesson on cross-compiling, flashing, debugging and simulating firmware with Renode on an nRF52840. | `embedded` `course` `blog` `added 2026-12-03` |
+| [MicroZig](https://github.com/ZigEmbeddedGroup/microzig) | Zig framework and HALs for writing firmware for RP2040, STM32, nRF and more. | `embedded` `tool` `open-source` `added 2026-12-03` |
+| [littlefs](https://github.com/littlefs-project/littlefs) | Power-loss-resilient little filesystem for microcontrollers with wear leveling. | `embedded` `tool` `open-source` `added 2026-12-03` |
+| [nanopb](https://github.com/nanopb/nanopb) | Small-footprint Protocol Buffers implementation in ANSI C for microcontrollers. | `embedded` `iot` `tool` `open-source` `added 2026-12-03` |
+| [Contiki-NG](https://github.com/contiki-ng/contiki-ng) | Open-source OS for resource-constrained IoT devices with 6LoWPAN, RPL and 802.15.4 stacks. | `embedded` `iot` `open-source` `added 2026-12-03` |
+| [Eclipse ThreadX](https://github.com/eclipse-threadx/threadx) | MIT-licensed, safety-certified industrial RTOS formerly Azure RTOS. | `embedded` `open-source` `added 2026-12-03` |
+| [Apache Mynewt](https://github.com/apache/mynewt-core) | Modular open-source RTOS with a BLE 5 stack for connected devices. | `embedded` `iot` `open-source` `added 2026-12-03` |
+| [Eclipse Mosquitto](https://github.com/eclipse/mosquitto) | Lightweight open-source MQTT broker widely used for IoT messaging. | `iot` `tool` `open-source` `added 2026-12-03` |
+| [open62541](https://github.com/open62541/open62541) | Open-source C implementation of OPC UA for industrial IoT and embedded targets. | `iot` `industrial` `open-source` `added 2026-12-03` |
+| [CMock](https://github.com/ThrowTheSwitch/CMock) | Auto-generates mocks from C headers for unit testing embedded firmware with Unity. | `embedded` `tool` `open-source` `added 2026-12-03` |
+| [kas](https://github.com/siemens/kas) | Setup tool for Yocto/OpenEmbedded builds driven by a simple YAML file. | `embedded` `tool` `open-source` `added 2026-12-03` |
+| [LVGL MicroPython](https://github.com/lvgl/lv_micropython) | MicroPython bindings for the LVGL graphics library for MCU displays. | `embedded` `tool` `open-source` `added 2026-12-03` |
 
 <sub>[⬆ back to top](#contents)</sub>
 
@@ -1182,4 +1203,4 @@ Found a great free or open-source electronics resource? See [CONTRIBUTING.md](CO
 This list is released under CC0 1.0. Each linked resource keeps its own licence.
 
 
-<sub>Last generated 2026-12-02.</sub>
+<sub>Last generated 2026-12-03.</sub>
