@@ -1,6 +1,6 @@
 # Awesome Free Electronics ⚡
 
-![Resources](https://img.shields.io/badge/resources-1084-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
+![Resources](https://img.shields.io/badge/resources-1096-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
 
 A curated list of **free and open-source** electronics tools, simulators, calculators, blogs, YouTube channels, courses, free assets and project-based-learning (PBL) projects, from basic electronics to analog, digital, PCB design, embedded systems, IoT, VLSI, FPGA, robotics, PLC, RF, power electronics and more.
 
@@ -19,7 +19,7 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 - [🧾 Calculators & Reference Tools](#calculators--reference-tools) (48)
 - [🗂️ PCB Community Projects & Free Assets](#pcb-community-projects--free-assets) (60)
 - [📺 YouTube, Blogs, Courses, Communities & AI-Built Tools](#youtube-blogs-courses-communities--ai-built-tools) (63)
-- [🆕 Latest Additions](#latest-additions) (384)
+- [🆕 Latest Additions](#latest-additions) (396)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -1189,6 +1189,18 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 | [CMock](https://github.com/ThrowTheSwitch/CMock) | Auto-generates mocks from C headers for unit testing embedded firmware with Unity. | `embedded` `tool` `open-source` `added 2026-12-03` |
 | [kas](https://github.com/siemens/kas) | Setup tool for Yocto/OpenEmbedded builds driven by a simple YAML file. | `embedded` `tool` `open-source` `added 2026-12-03` |
 | [LVGL MicroPython](https://github.com/lvgl/lv_micropython) | MicroPython bindings for the LVGL graphics library for MCU displays. | `embedded` `tool` `open-source` `added 2026-12-03` |
+| [Open32Drone](https://github.com/npu-ius-lab/open32drone) | ESP32-S3 micro-drone with optical-flow hold, MAVLink/ROS 2 support and bilingual build and tuning guides. | `robotics` `drones` `pbl-project` `open-source` `added 2026-12-04` |
+| [Open Industry Project](https://github.com/Open-Industry-Project/Open-Industry-Project) | MIT-licensed browser industrial automation simulator with conveyors, robots and a built-in ladder/ST PLC. | `PLC` `simulator` `open-source` `added 2026-12-04` |
+| [Mobile Robot Full-Stack Course](https://github.com/Seeed-Projects/mobile-robot-full-stack-course) | Open hands-on course covering ROS 2, SLAM, navigation, AI perception and manipulation on Jetson. | `robotics` `course` `open-source` `added 2026-12-04` |
+| [PV System Digital Twin](https://github.com/vicena-labs/photovoltaic-system-digital-twin) | MIT Python digital twin of PV modules, MPPT, converters, inverter and storage with calibration and validation. | `solar` `power` `tool` `open-source` `added 2026-12-04` |
+| [COMET Hexacopter](https://github.com/uastw-embsys/comet) | Open 3D-printed Y6 hexacopter with CAD, BOM, build manual and INAV config for embedded-systems teaching. | `drones` `pbl-project` `open-source` `added 2026-12-04` |
+| [ESP32 PCB Drone](https://github.com/Sagaz0501/esp32-drone) | KiCad PCB-frame quadcopter with Madgwick IMU firmware, 500 Hz PID loop and WiFi web UI. | `drones` `pcb` `pbl-project` `open-source` `added 2026-12-04` |
+| [MIRA Micro-UAV](https://github.com/Lucas-Kido/mira) | Modular open-source indoor micro-UAV with 3D-printed airframe and ROS 2 / Micro XRCE-DDS software. | `drones` `robotics` `open-source` `added 2026-12-04` |
+| [Solar Stewart Tracker](https://github.com/Real-Time-Stewart-Solar-Tracker/Solar-Stewart-Tracker) | MIT C++17 solar tracker using camera vision and a 3-RRS Stewart platform on Raspberry Pi. | `solar` `robotics` `pbl-project` `open-source` `added 2026-12-04` |
+| [PX4 ROS 2 Drone Navigation](https://github.com/formiat/px4-ros2-drone-nav) | PX4/Gazebo ROS 2 stack for GNSS-denied navigation with VIO, lidar odometry and MPPC avoidance. | `drones` `robotics` `open-source` `added 2026-12-04` |
+| [OpenFAST](https://github.com/OpenFAST/openfast) | NREL open-source multi-physics wind turbine simulation framework. | `power` `tool` `open-source` `added 2026-12-04` |
+| [Open Dynamic Robot Initiative](https://github.com/open-dynamic-robot-initiative) | Open torque-controlled robot hardware and software platform for legged robot research. | `robotics` `community` `open-source` `added 2026-12-04` |
+| [OpenStudio](https://github.com/NREL/OpenStudio) | NREL cross-platform building energy modeling tools built on EnergyPlus. | `power` `solar` `tool` `open-source` `added 2026-12-04` |
 
 <sub>[⬆ back to top](#contents)</sub>
 
@@ -1203,4 +1215,4 @@ Found a great free or open-source electronics resource? See [CONTRIBUTING.md](CO
 This list is released under CC0 1.0. Each linked resource keeps its own licence.
 
 
-<sub>Last generated 2026-12-03.</sub>
+<sub>Last generated 2026-12-04.</sub>
