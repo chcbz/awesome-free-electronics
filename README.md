@@ -1,6 +1,6 @@
 # Awesome Free Electronics ⚡
 
-![Resources](https://img.shields.io/badge/resources-1096-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
+![Resources](https://img.shields.io/badge/resources-1109-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
 
 A curated list of **free and open-source** electronics tools, simulators, calculators, blogs, YouTube channels, courses, free assets and project-based-learning (PBL) projects, from basic electronics to analog, digital, PCB design, embedded systems, IoT, VLSI, FPGA, robotics, PLC, RF, power electronics and more.
 
@@ -19,7 +19,7 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 - [🧾 Calculators & Reference Tools](#calculators--reference-tools) (48)
 - [🗂️ PCB Community Projects & Free Assets](#pcb-community-projects--free-assets) (60)
 - [📺 YouTube, Blogs, Courses, Communities & AI-Built Tools](#youtube-blogs-courses-communities--ai-built-tools) (63)
-- [🆕 Latest Additions](#latest-additions) (396)
+- [🆕 Latest Additions](#latest-additions) (409)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -1201,6 +1201,19 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 | [OpenFAST](https://github.com/OpenFAST/openfast) | NREL open-source multi-physics wind turbine simulation framework. | `power` `tool` `open-source` `added 2026-12-04` |
 | [Open Dynamic Robot Initiative](https://github.com/open-dynamic-robot-initiative) | Open torque-controlled robot hardware and software platform for legged robot research. | `robotics` `community` `open-source` `added 2026-12-04` |
 | [OpenStudio](https://github.com/NREL/OpenStudio) | NREL cross-platform building energy modeling tools built on EnergyPlus. | `power` `solar` `tool` `open-source` `added 2026-12-04` |
+| [RFSpace](https://himalayanlabs.ai/rfspace/) | Free interactive RF learning space with 23 calculators, 19 animated explainers and 19 hands-on workshops. | `rf` `calculator` `tool` `ai-built-tool` `added 2026-12-05` |
+| [sdr-playground (DSP: Zero to Hero)](https://github.com/MrZoller/sdr-playground) | From-scratch numpy DSP course taking raw RTL-SDR IQ up to a neural modulation classifier, with each concept verified against a reference. | `dsp` `sdr` `course` `pbl-project` `open-source` `added 2026-12-05` |
+| [FT8 Demo](https://tsunaminoai.github.io/ft8/) | Interactive WebAssembly walkthrough of the FT8 ham protocol showing packing, LDPC, Gray coding, sync and modulation with live audio. | `rf` `dsp` `tool` `simulator` `open-source` `added 2026-12-05` |
+| [no-sdr](https://github.com/gbozo/no-sdr) | Multi-user browser WebSDR server in Rust for RTL-SDR, HackRF and others with waterfall and 30+ native decoders. | `sdr` `rf` `tool` `open-source` `added 2026-12-05` |
+| [Mergen Scope](https://github.com/AlpGoXd/mergen-scope) | Apache-2.0 browser workspace for spectrum analyzer, scope CSV and Touchstone files with Smith chart, markers and FFT. | `rf` `tool` `open-source` `added 2026-12-05` |
+| [Fresh Mayhem](https://github.com/superbasicstudio/fresh-mayhem) | Open-source interactive learning dashboard for HackRF + PortaPack Mayhem firmware with RF basics, frequency maps and simulator. | `sdr` `rf` `tool` `open-source` `ai-built-tool` `added 2026-12-05` |
+| [CyberEther](https://github.com/luigifcruz/CyberEther) | GPU-accelerated SDR flowgraph and visualization framework on Vulkan, Metal and WebGPU that also runs in the browser. | `sdr` `dsp` `tool` `open-source` `added 2026-12-05` |
+| [OpenDPD](https://opendpd.com/) | Open-source PyTorch framework and browser Studio for training digital predistorters that linearize RF power amplifiers. | `rf` `dsp` `tool` `open-source` `added 2026-12-05` |
+| [SigMF](https://github.com/sigmf/SigMF) | Open standard for describing recorded RF signal captures with portable metadata. | `sdr` `dsp` `tool` `open-source` `added 2026-12-05` |
+| [gr-bluetooth](https://github.com/greatscottgadgets/gr-bluetooth) | GNU Radio blocks for Bluetooth baseband sniffing and analysis with SDR hardware. | `rf` `sdr` `tool` `open-source` `added 2026-12-05` |
+| [ggwave](https://github.com/ggerganov/ggwave) | Tiny library for transmitting small data payloads over sound using FSK, running on MCUs to browsers. | `dsp` `sensors` `tool` `open-source` `added 2026-12-05` |
+| [pyadi-iio](https://github.com/analogdevicesinc/pyadi-iio) | Analog Devices Python interfaces for PlutoSDR, AD9361 and other IIO RF and sensor hardware. | `rf` `sdr` `tool` `open-source` `added 2026-12-05` |
+| [arduino-audio-tools](https://github.com/pschatzmann/arduino-audio-tools) | Arduino and ESP32 audio library for I2S, ADC and DAC streaming, filtering and codecs. | `dsp` `embedded` `sensors` `tool` `open-source` `added 2026-12-05` |
 
 <sub>[⬆ back to top](#contents)</sub>
 
@@ -1215,4 +1228,4 @@ Found a great free or open-source electronics resource? See [CONTRIBUTING.md](CO
 This list is released under CC0 1.0. Each linked resource keeps its own licence.
 
 
-<sub>Last generated 2026-12-04.</sub>
+<sub>Last generated 2026-12-05.</sub>
